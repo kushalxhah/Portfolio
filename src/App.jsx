@@ -188,7 +188,7 @@ export default function App() {
       title: 'Velor Perfumes',
       desc: 'A luxury fragrance e-commerce platform built with the MERN stack, featuring curated perfume collections, interactive product browsing, cart management, and full-stack order workflows.',
       tech: 'MongoDB · Express.js · React · Node.js',
-      link: 'https://github.com/kushalxhah',
+      link: 'https://velor-perfume.vercel.app/',
       image: velorPerfumesImg,
       fallbackImage: velorPerfumesImg
     }

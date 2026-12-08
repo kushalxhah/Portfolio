@@ -43,7 +43,7 @@ input, button, textarea, select {
 
 /* Offset first section below floating dock header */
 #home {
-  padding-top: 140px !important;
+  padding-top: 100px !important;
 }
 
 html {
@@ -178,7 +178,7 @@ body {
 
 section {
   width: 100%;
-  padding: 90px 40px;
+  padding: 52px 40px;
   position: relative;
   display: flex;
   justify-content: center;
@@ -209,13 +209,13 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
   font-size: clamp(2rem, 4vw, 2.6rem);
   font-weight: 800;
   letter-spacing: -0.02em;
-  margin: 0 auto 32px auto;
+  margin: 0 auto 24px auto;
   background: var(--accent-gradient-text);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   border-bottom: 1px solid rgba(99, 102, 241, 0.15);
-  padding-bottom: 14px;
+  padding-bottom: 12px;
   display: block;
   width: fit-content;
   text-align: center;
@@ -1398,7 +1398,7 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
 
   /* Sections */
   section {
-    padding: 80px 24px;
+    padding: 48px 24px;
   }
 
 
@@ -1486,16 +1486,16 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
 @media (max-width: 768px) {
 
   section {
-    padding: 70px 18px;
+    padding: 42px 18px;
   }
 
   #home {
-    padding-top: 40px !important;
+    padding-top: 36px !important;
   }
 
   .section-title {
     font-size: 1.9rem;
-    margin-bottom: 22px;
+    margin-bottom: 18px;
   }
 
   /* Hero: name and code section level alignment */
@@ -1674,15 +1674,15 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
 @media (max-width: 480px) {
 
   section {
-    padding: 60px 14px;
+    padding: 36px 14px;
   }
 
   #home {
-    padding-top: 40px !important;
+    padding-top: 32px !important;
   }
 
   #contact {
-    padding-bottom: 100px !important;
+    padding-bottom: 92px !important;
   }
 
   /* Navbar: fully compact bottom dock */
@@ -1989,7 +1989,7 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 28px;
-  margin-top: 30px;
+  margin-top: 16px;
   width: 100%;
 }
 
@@ -2002,8 +2002,8 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
     position: relative;
     width: 100%;
     max-width: 350px;
-    margin: 20px auto 0 auto;
-    height: 530px;
+    margin: 12px auto 0 auto;
+    height: 516px;
     display: flex;
     flex-direction: column;
     align-items: center;
