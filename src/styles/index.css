@@ -2003,7 +2003,7 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
     width: 100%;
     max-width: 350px;
     margin: 20px auto 0 auto;
-    height: 500px;
+    height: 530px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -2034,11 +2034,11 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
       inset 0 1px 0 rgba(255, 255, 255, 0.7) !important;
   }
 
-  /* Stacked card peeks out from underneath and behind */
+  /* Second card peeks out from underneath */
   .project-stack-item.stacked-card {
-    z-index: 5;
-    transform: translate3d(0, 46px, 0) scale(0.95);
-    opacity: 0.88;
+    z-index: 6;
+    transform: translate3d(0, 44px, 0) scale(0.95);
+    opacity: 0.9;
     filter: brightness(0.88);
     pointer-events: auto;
   }
@@ -2047,6 +2047,21 @@ section h1, section h2, section h3, section h4, section h5, section h6, section 
     box-shadow: 
       0 10px 30px rgba(0, 0, 0, 0.35),
       inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+  }
+
+  /* Third card peeks out behind the second card */
+  .project-stack-item.stacked-card-back {
+    z-index: 2;
+    transform: translate3d(0, 82px, 0) scale(0.9);
+    opacity: 0.76;
+    filter: brightness(0.76);
+    pointer-events: auto;
+  }
+
+  .project-stack-item.stacked-card-back .project-card-3d {
+    box-shadow: 
+      0 8px 24px rgba(0, 0, 0, 0.3),
+      inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
   }
 }
 

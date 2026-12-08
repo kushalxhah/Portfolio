@@ -11,6 +11,7 @@ import SocialConnect from './components/SocialConnect.jsx'
 import { useRoleCycler } from './hooks/useRoleCycler.js'
 import brtsPortalImage from './assets/brts_portal.png'
 import joyspoonImg from './assets/joyspoon_mukhvas.png'
+import velorPerfumesImg from './assets/velor_perfumes.jpg'
 
 export default function App() {
   const [activeSection, setActiveSection] = useState('home')
@@ -179,6 +180,17 @@ export default function App() {
       link: 'https://brts-app-7yiwjohpqoar3mu8j5pzie.streamlit.app/',
       image: brtsPortalImage,
       fallbackImage: brtsPortalImage
+    },
+    {
+      num: '03',
+      type: 'web',
+      typeName: 'MERN Full Stack',
+      title: 'Velor Perfumes',
+      desc: 'A luxury fragrance e-commerce platform built with the MERN stack, featuring curated perfume collections, interactive product browsing, cart management, and full-stack order workflows.',
+      tech: 'MongoDB · Express.js · React · Node.js',
+      link: 'https://github.com/kushalxhah',
+      image: velorPerfumesImg,
+      fallbackImage: velorPerfumesImg
     }
   ]
   const filteredProjects = projectsData.filter(
@@ -403,7 +415,13 @@ export default function App() {
               onTouchEnd={handleTouchEnd}
             >
               {filteredProjects.map((p, idx) => {
-                const positionClass = idx === activeProjectIdx ? 'active-card' : 'stacked-card';
+                const offset = (idx - activeProjectIdx + filteredProjects.length) % filteredProjects.length;
+                const positionClass =
+                  offset === 0
+                    ? 'active-card'
+                    : offset === 1
+                    ? 'stacked-card'
+                    : 'stacked-card-back';
                 return (
                   <div 
                     key={p.num} 
